@@ -1,16 +1,16 @@
-## Hi there 👋
+# BEEGIS website
 
-<!--
-**Beegis/beegis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Source of the BEEGIS website (https://beegis.it): free Android apps and QGIS plugins for geological fieldwork.
 
-Here are some ideas to get you started:
+- `index.html`: the whole site in a single page (Italian and English, switch with IT / EN).
+- Hosting: GitHub Pages, from the `main` branch, root folder. Not published yet.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Going live (when decided)
+1. Make this repository public.
+2. Settings > Pages > Source: `main`, folder `/ (root)`.
+3. Custom domain: `beegis.it` (add the DNS records indicated by GitHub at the domain registrar), then tick "Enforce HTTPS".
+4. Remove the "Simulazione / Preview" banner at the top of `index.html`.
+
+Downloads (APK and plugin ZIP files) will be published as GitHub Releases of each component repository.
+
+Licence: GNU GPL v3 (see `LICENSE`).
