@@ -3,7 +3,7 @@
 Source of the BEEGIS website (https://beegis.it): free Android apps and QGIS plugins for geological fieldwork.
 
 - `index.html`: the whole site in a single page (Italian and English, switch with IT / EN).
-- Hosting: GitHub Pages, from the `main` branch, root folder. Not published yet.
+- Hosting: GitHub Pages, from the `main` branch, root folder. Published at https://beegis.it
 
 ## Going live (when decided)
 1. Make this repository public.
