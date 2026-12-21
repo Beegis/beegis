@@ -118,6 +118,10 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.2;font-weight:700;text-wrap:
 .dl .nm{font-weight:800;font-style:italic;color:var(--accent);font-size:1.1rem}
 .dl .fmt,.dl .ver{color:var(--muted);font-size:.92rem}
 .dls{margin-top:24px}
+.dl .cnt{display:block;font-size:.8rem}
+.stats{margin-top:14px;color:var(--muted);font-size:.92rem;display:flex;gap:6px 24px;flex-wrap:wrap}
+.stats b{color:var(--accent)}
+.stats[hidden],.stats [hidden]{display:none}
 .dl .btn.off{justify-self:end}
 .dl .acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 @media (max-width:640px){.dl{grid-template-columns:minmax(0,1fr) auto}.dl .fmt,.dl .ver{grid-column:1}.dl .btn,.dl .acts{grid-column:2;grid-row:1 / span 3}.dl .acts .btn{grid-column:auto;grid-row:auto}}
@@ -317,14 +321,15 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
       <h2><span class="it">Scarica</span><span class="en">Download</span></h2>
       <p class="intro"><span class="it">I cinque plugin QGIS si scaricano da qui o dalle versioni (Releases) su GitHub, dove c'è anche il codice. Le app Android e beeSync arriveranno più avanti.</span><span class="en">The five QGIS plugins can be downloaded here or from the Releases on GitHub, together with their source code. The Android apps and beeSync will follow later.</span></p>
 
+      <p class="stats" id="stats" hidden><span id="st-v" hidden><span class="it">Visite al sito</span><span class="en">Site visits</span>: <b id="n-v"></b></span><span id="st-d" hidden><span class="it">Plugin scaricati</span><span class="en">Plugin downloads</span>: <b id="n-d"></b></span></p>
       <div class="dls">
         <div class="dl"><span class="nm">beeClino</span><span class="fmt"><span class="it">App Android (APK)</span><span class="en">Android app (APK)</span></span><span class="ver">v1.6</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
         <div class="dl"><span class="nm">beeNote</span><span class="fmt"><span class="it">App Android (APK)</span><span class="en">Android app (APK)</span></span><span class="ver">v1.1</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
-        <div class="dl"><span class="nm">beeRock</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.5.3</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeRock/releases/download/v0.5.3/beeRock-0.5.3.zip" data-goatcounter-click="download-beeRock-0.5.3" data-goatcounter-title="Download beeRock 0.5.3"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeRock" data-goatcounter-click="code-beeRock" data-goatcounter-title="Code beeRock"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
-        <div class="dl"><span class="nm">beeDip</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.3.3</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeDip/releases/download/v0.3.3/beeDip-0.3.3.zip" data-goatcounter-click="download-beeDip-0.3.3" data-goatcounter-title="Download beeDip 0.3.3"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeDip" data-goatcounter-click="code-beeDip" data-goatcounter-title="Code beeDip"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
-        <div class="dl"><span class="nm">beePic</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v2.0.1</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beePic/releases/download/v2.0.1/beePic-2.0.1.zip" data-goatcounter-click="download-beePic-2.0.1" data-goatcounter-title="Download beePic 2.0.1"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beePic" data-goatcounter-click="code-beePic" data-goatcounter-title="Code beePic"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
-        <div class="dl"><span class="nm">beeBook</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v1.5.0</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeBook/releases/download/v1.5.0/beeBook-1.5.0.zip" data-goatcounter-click="download-beeBook-1.5.0" data-goatcounter-title="Download beeBook 1.5.0"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeBook" data-goatcounter-click="code-beeBook" data-goatcounter-title="Code beeBook"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
-        <div class="dl"><span class="nm">beeHand</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.1.2</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeHand/releases/download/v0.1.2/beeHand-0.1.2.zip" data-goatcounter-click="download-beeHand-0.1.2" data-goatcounter-title="Download beeHand 0.1.2"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeHand" data-goatcounter-click="code-beeHand" data-goatcounter-title="Code beeHand"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beeRock</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.5.3<span class="cnt" data-repo="beeRock"></span></span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeRock/releases/download/v0.5.3/beeRock-0.5.3.zip" data-goatcounter-click="download-beeRock-0.5.3" data-goatcounter-title="Download beeRock 0.5.3"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeRock" data-goatcounter-click="code-beeRock" data-goatcounter-title="Code beeRock"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beeDip</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.3.3<span class="cnt" data-repo="beeDip"></span></span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeDip/releases/download/v0.3.3/beeDip-0.3.3.zip" data-goatcounter-click="download-beeDip-0.3.3" data-goatcounter-title="Download beeDip 0.3.3"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeDip" data-goatcounter-click="code-beeDip" data-goatcounter-title="Code beeDip"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beePic</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v2.0.1<span class="cnt" data-repo="beePic"></span></span><span class="acts"><a class="btn" href="https://github.com/Beegis/beePic/releases/download/v2.0.1/beePic-2.0.1.zip" data-goatcounter-click="download-beePic-2.0.1" data-goatcounter-title="Download beePic 2.0.1"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beePic" data-goatcounter-click="code-beePic" data-goatcounter-title="Code beePic"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beeBook</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v1.5.0<span class="cnt" data-repo="beeBook"></span></span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeBook/releases/download/v1.5.0/beeBook-1.5.0.zip" data-goatcounter-click="download-beeBook-1.5.0" data-goatcounter-title="Download beeBook 1.5.0"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeBook" data-goatcounter-click="code-beeBook" data-goatcounter-title="Code beeBook"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beeHand</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.1.2<span class="cnt" data-repo="beeHand"></span></span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeHand/releases/download/v0.1.2/beeHand-0.1.2.zip" data-goatcounter-click="download-beeHand-0.1.2" data-goatcounter-title="Download beeHand 0.1.2"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeHand" data-goatcounter-click="code-beeHand" data-goatcounter-title="Code beeHand"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
         <div class="dl"><span class="nm">beeSync</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.3.1</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
       </div>
 
@@ -411,6 +416,36 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
       selectAddr();
     }
   });
+  // contatori: download dalle Releases di GitHub, visite da GoatCounter (se il contatore pubblico è attivo)
+  var stats = document.getElementById("stats");
+  function fmt(n) { return n.toLocaleString("it-IT"); }
+  var cells = document.querySelectorAll(".cnt[data-repo]");
+  var total = 0, pending = cells.length;
+  Array.prototype.forEach.call(cells, function (el) {
+    fetch("https://api.github.com/repos/Beegis/" + el.getAttribute("data-repo") + "/releases?per_page=100")
+      .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+      .then(function (rel) {
+        var n = 0;
+        rel.forEach(function (x) { (x.assets || []).forEach(function (a) { n += a.download_count || 0; }); });
+        el.innerHTML = fmt(n) + ' <span class="it">download</span><span class="en">downloads</span>';
+        total += n;
+      })
+      .catch(function () {})
+      .then(function () {
+        if (--pending === 0 && total > 0) {
+          document.getElementById("n-d").textContent = fmt(total);
+          document.getElementById("st-d").hidden = false; stats.hidden = false;
+        }
+      });
+  });
+  fetch("https://beegis.goatcounter.com/counter/TOTAL.json")
+    .then(function (r) { if (!r.ok) throw r.status; return r.json(); })
+    .then(function (d) {
+      if (!d || !d.count) return;
+      document.getElementById("n-v").textContent = String(d.count).replace(/\u202f/g, ".");
+      document.getElementById("st-v").hidden = false; stats.hidden = false;
+    })
+    .catch(function () {});
 })();
 </script>
 
