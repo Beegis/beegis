@@ -113,12 +113,14 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.2;font-weight:700;text-wrap:
 .plugs{margin-top:14px}
 @media (max-width:700px){.plug{grid-template-columns:1fr}.plug .meta{white-space:normal}}
 
-.dl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.1fr) minmax(0,.8fr) auto;gap:6px 16px;align-items:center;padding-block:14px;border-top:1px solid var(--line)}
+.dl{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.1fr) minmax(0,.8fr) 200px;gap:6px 16px;align-items:center;padding-block:14px;border-top:1px solid var(--line)}
 .dl:last-of-type{border-bottom:1px solid var(--line)}
 .dl .nm{font-weight:800;font-style:italic;color:var(--accent);font-size:1.1rem}
 .dl .fmt,.dl .ver{color:var(--muted);font-size:.92rem}
 .dls{margin-top:24px}
-@media (max-width:640px){.dl{grid-template-columns:minmax(0,1fr) auto}.dl .fmt,.dl .ver{grid-column:1}.dl .btn{grid-column:2;grid-row:1 / span 3}}
+.dl .btn.off{justify-self:end}
+.dl .acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+@media (max-width:640px){.dl{grid-template-columns:minmax(0,1fr) auto}.dl .fmt,.dl .ver{grid-column:1}.dl .btn,.dl .acts{grid-column:2;grid-row:1 / span 3}.dl .acts .btn{grid-column:auto;grid-row:auto}}
 .how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;font-size:.93rem;color:var(--muted)}
 .how h3{font-size:.95rem;color:var(--fg);font-weight:700;margin-bottom:4px}
 @media (max-width:700px){.how{grid-template-columns:1fr}}
@@ -291,7 +293,7 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
         <article class="plug">
           <h3>beePic</h3>
           <p><span class="it">Foto georeferenziate da EXIF, tracce GPX o inserimento manuale; tabella a lazo e fotolibro in PDF.</span><span class="en">Georeferenced photos from EXIF, GPX tracks or manual entry; lasso table and PDF photo book.</span></p>
-          <span class="meta">v2.0.0</span>
+          <span class="meta">v2.0.1</span>
         </article>
         <article class="plug">
           <h3>beeBook</h3>
@@ -301,7 +303,7 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
         <article class="plug">
           <h3>beeHand</h3>
           <p><span class="it">Disegno a mano libera in QGIS: punti, linee, aree, pennello e gomma, note come etichette, esportazione in SVG.</span><span class="en">Freehand drawing in QGIS: points, lines, areas, brush and eraser, notes as labels, SVG export.</span></p>
-          <span class="meta">v0.1.1</span>
+          <span class="meta">v0.1.2</span>
         </article>
         <article class="plug">
           <h3>beeSync</h3>
@@ -313,16 +315,16 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
 
     <section class="sec" id="scarica">
       <h2><span class="it">Scarica</span><span class="en">Download</span></h2>
-      <p class="intro"><span class="it">I file saranno pubblicati come versioni (Releases) su GitHub. I pulsanti si attiveranno alla pubblicazione.</span><span class="en">Files will be published as Releases on GitHub. The buttons will switch on when they go live.</span></p>
+      <p class="intro"><span class="it">I cinque plugin QGIS si scaricano da qui o dalle versioni (Releases) su GitHub, dove c'è anche il codice. Le app Android e beeSync arriveranno più avanti.</span><span class="en">The five QGIS plugins can be downloaded here or from the Releases on GitHub, together with their source code. The Android apps and beeSync will follow later.</span></p>
 
       <div class="dls">
         <div class="dl"><span class="nm">beeClino</span><span class="fmt"><span class="it">App Android (APK)</span><span class="en">Android app (APK)</span></span><span class="ver">v1.6</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
         <div class="dl"><span class="nm">beeNote</span><span class="fmt"><span class="it">App Android (APK)</span><span class="en">Android app (APK)</span></span><span class="ver">v1.1</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
-        <div class="dl"><span class="nm">beeRock</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.5.3</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
-        <div class="dl"><span class="nm">beeDip</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.3.3</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
-        <div class="dl"><span class="nm">beePic</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v2.0.0</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
-        <div class="dl"><span class="nm">beeBook</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v1.5.0</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
-        <div class="dl"><span class="nm">beeHand</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.1.1</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
+        <div class="dl"><span class="nm">beeRock</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.5.3</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeRock/releases/download/v0.5.3/beeRock-0.5.3.zip" data-goatcounter-click="download-beeRock-0.5.3" data-goatcounter-title="Download beeRock 0.5.3"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeRock" data-goatcounter-click="code-beeRock" data-goatcounter-title="Code beeRock"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beeDip</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.3.3</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeDip/releases/download/v0.3.3/beeDip-0.3.3.zip" data-goatcounter-click="download-beeDip-0.3.3" data-goatcounter-title="Download beeDip 0.3.3"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeDip" data-goatcounter-click="code-beeDip" data-goatcounter-title="Code beeDip"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beePic</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v2.0.1</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beePic/releases/download/v2.0.1/beePic-2.0.1.zip" data-goatcounter-click="download-beePic-2.0.1" data-goatcounter-title="Download beePic 2.0.1"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beePic" data-goatcounter-click="code-beePic" data-goatcounter-title="Code beePic"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beeBook</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v1.5.0</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeBook/releases/download/v1.5.0/beeBook-1.5.0.zip" data-goatcounter-click="download-beeBook-1.5.0" data-goatcounter-title="Download beeBook 1.5.0"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeBook" data-goatcounter-click="code-beeBook" data-goatcounter-title="Code beeBook"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
+        <div class="dl"><span class="nm">beeHand</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.1.2</span><span class="acts"><a class="btn" href="https://github.com/Beegis/beeHand/releases/download/v0.1.2/beeHand-0.1.2.zip" data-goatcounter-click="download-beeHand-0.1.2" data-goatcounter-title="Download beeHand 0.1.2"><span class="it">Scarica</span><span class="en">Download</span></a><a class="btn ghost" href="https://github.com/Beegis/beeHand" data-goatcounter-click="code-beeHand" data-goatcounter-title="Code beeHand"><span class="it">Codice</span><span class="en">Code</span></a></span></div>
         <div class="dl"><span class="nm">beeSync</span><span class="fmt"><span class="it">Plugin QGIS (ZIP)</span><span class="en">QGIS plugin (ZIP)</span></span><span class="ver">v0.3.1</span><span class="btn off"><span class="it">In arrivo</span><span class="en">Coming soon</span></span></div>
       </div>
 
@@ -343,7 +345,7 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
       <div class="two">
         <div>
           <h3><span class="it">Software libero</span><span class="en">Free software</span></h3>
-          <p><span class="it">BEEGIS è distribuito con licenza GNU GPL. Puoi usarlo, studiarlo, modificarlo e condividerlo; le versioni derivate devono restare libere, con il codice disponibile. Il codice di ogni componente sarà su GitHub.</span><span class="en">BEEGIS is released under the GNU GPL. You can use, study, modify and share it; derived versions must stay free, with the source code available. The code for each component will be on GitHub.</span></p>
+          <p><span class="it">BEEGIS è distribuito con licenza GNU GPL. Puoi usarlo, studiarlo, modificarlo e condividerlo; le versioni derivate devono restare libere, con il codice disponibile. Il codice dei plugin QGIS è su GitHub; quello degli altri componenti sarà pubblicato più avanti.</span><span class="en">BEEGIS is released under the GNU GPL. You can use, study, modify and share it; derived versions must stay free, with the source code available. The code of the QGIS plugins is on GitHub; the code of the other components will be published later.</span></p>
         </div>
         <div>
           <h3>Credits</h3>
@@ -367,6 +369,7 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
 
   <footer>
     <span><span class="it">BEEGIS · software libero per la geologia di campagna</span><span class="en">BEEGIS · free software for field geology</span></span>
+    <span><span class="it">Statistiche anonime, senza cookie (GoatCounter)</span><span class="en">Anonymous statistics, no cookies (GoatCounter)</span></span>
     <span><span class="it">Dicembre 2026</span><span class="en">December 2026</span></span>
   </footer>
 </div>
@@ -411,4 +414,5 @@ footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute
 })();
 </script>
 
+<script data-goatcounter="https://beegis.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
